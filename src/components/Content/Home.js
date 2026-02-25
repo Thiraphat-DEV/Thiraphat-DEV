@@ -2,15 +2,28 @@
 import React, { Component } from 'react'
 import Social from '../Social'
 import ReactTyping from 'react-typing-effect'
+
 class Home extends Component {
     render() {
         return (
             <div className="condiv home">
-                <img src="https://images.unsplash.com/photo-1573767291321-c0af2eaf5266?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=762&q=80" alt="profile" className="profile"/>
-                {/* typing Effect */}
-                <ReactTyping text={['THIRAPHAT C.', 'CODE FOR LIFE']} className="typing" speed={100} eraseDelay={200}></ReactTyping>
-                <Social />
-            </div >
+                <div>
+                    <p style={{ fontFamily: 'var(--font-mono)', fontSize: '.95rem', color: 'var(--accent)', marginBottom: '16px' }}>
+                        Hi, my name is
+                    </p>
+                    <ReactTyping
+                        text={['Thiraphat C.', 'Full Stack Engineer', 'Code For Life']}
+                        className="typing"
+                        speed={100}
+                        eraseDelay={1500}
+                    />
+                    <p style={{ fontSize: '1rem', color: 'var(--text-muted)', maxWidth: '500px', lineHeight: '1.8', margin: '24px 0 40px' }}>
+                        I build scalable, high-performance web applications end-to-end —
+                        from intuitive frontend experiences to robust backend systems.
+                    </p>
+                    <Social />
+                </div>
+            </div>
         )
     }
 }

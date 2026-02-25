@@ -5,9 +5,18 @@ class Social extends Component {
     render() {
         return (
             <div className="social">
-                <a href="" target="_blank" rel="noopen noref" ><i class="fab fa-facebook-messenger"></i></a>
-                <a href="" target="_blank" rel="noopen noref" ><i class="fas fa-code"></i></a>
-                <a href="" target="_blank" rel="noopen noref" ><i class="fab fa-instagram"></i></a>
+                <a href="https://www.linkedin.com/in/ThiraphatChorakhe/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                    <i className="fab fa-linkedin-in"></i>
+                </a>
+                <a href="https://github.com/Thiraphat-DEV" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                    <i className="fab fa-github"></i>
+                </a>
+                <a href="https://www.facebook.com/thiraphat.boat/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                    <i className="fab fa-facebook-f"></i>
+                </a>
+                <a href="mailto:thiraboaty@gmail.com" aria-label="Email">
+                    <i className="fas fa-envelope"></i>
+                </a>
             </div>
         )
     }
