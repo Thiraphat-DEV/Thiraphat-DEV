@@ -109,16 +109,6 @@ const thiraphat = {
 
 ---
 
-## 🏗️ Featured Project
-
-<a href="https://github.com/Thiraphat-DEV/MySelf">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Thiraphat-DEV&repo=MySelf&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6366F1&icon_color=6366F1&text_color=C9D1D9" />
-</a>
-
-> **MySelf** — A modern personal portfolio built with React, shadcn/ui, Framer Motion, and Tailwind CSS featuring smooth animations, typewriter effects, and responsive design.
-
----
-
 ## 🐍 Contribution Graph
 
 <div align="center">
@@ -135,7 +125,7 @@ const thiraphat = {
 
 <div align="center">
 
-### 💡 *"First, solve the problem. Then, write the code."* — John Johnson
+### 💡 *"Better 1% for Everyday"*
 
 <br />
 
