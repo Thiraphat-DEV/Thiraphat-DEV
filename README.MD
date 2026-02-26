@@ -22,9 +22,7 @@
 const thiraphat = {
   role: "FullStack Developer",
   location: "Thailand 🇹🇭",
-  education: "Engineering Studies",
-  currentFocus: ["Scalable Architecture", "Performance Optimization", "DevOps"],
-  funFact: "I believe clean code is not just a practice — it's a mindset.",
+  funFact: "Clean code a mindset.",
 };
 ```
 
