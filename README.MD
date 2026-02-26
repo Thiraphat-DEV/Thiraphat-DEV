@@ -2,9 +2,9 @@
 
 # Hey there 👋 I'm Thiraphat Chorakhe
 
-### `Senior FullStack Developer` 🇹🇭
+### `FullStack Developer` 🇹🇭
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6366F1&center=true&vCenter=true&random=false&width=520&lines=Senior+FullStack+Developer;Building+Scalable+Web+Applications;Clean+Code+%7C+Best+Practices;Always+Learning%2C+Always+Growing" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6366F1&center=true&vCenter=true&random=false&width=520&lines=FullStack+Developer;Building+Scalable+Web+Applications;Clean+Code+%7C+Best+Practices;Always+Learning%2C+Always+Growing" alt="Typing SVG" /></a>
 
 <br />
 
@@ -21,10 +21,9 @@
 
 ```typescript
 const thiraphat = {
-  role: "Senior FullStack Developer",
+  role: "FullStack Developer",
   location: "Thailand 🇹🇭",
   education: "Engineering Studies",
-  experience: "5+ years building web applications",
   currentFocus: ["Scalable Architecture", "Performance Optimization", "DevOps"],
   funFact: "I believe clean code is not just a practice — it's a mindset.",
 };
